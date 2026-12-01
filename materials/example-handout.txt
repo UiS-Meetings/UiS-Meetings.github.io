@@ -1,0 +1,14 @@
+EXAMPLE SEMINAR HANDOUT
+Open science, shared possibilities
+
+This is a placeholder handout for the local website preview.
+The event and speaker are fictional.
+
+To add real materials:
+1. Put a PDF or another document in the materials folder.
+2. Add its path to the event's links in events.js.
+
+Example:
+links: [{ label: "Download slides", url: "materials/my-slides.pdf" }]
+
+For a recording, use a normal web address instead of a file path.

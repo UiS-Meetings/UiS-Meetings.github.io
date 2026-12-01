@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0c1422">
+  <meta name="description" content="Seminars and presentations at the University of Stavanger. Explore upcoming talks and revisit previous events.">
+  <title>Seminars & presentations · University of Stavanger</title>
+  <link rel="icon" href="assets/uis-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="events.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#programme">Skip to events</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Seminars home">
+        <img src="assets/uis-logo.svg" alt="University of Stavanger" width="176" height="66">
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#upcoming" data-nav="upcoming" aria-current="page">Upcoming</a>
+        <a href="#archive" data-nav="archive">Archive</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="university-link" href="https://www.uis.no/en" target="_blank" rel="noopener">uis.no <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro container" aria-labelledby="page-title">
+      <div class="eyebrow"><span class="small-rule"></span> UNIVERSITY OF STAVANGER</div>
+      <div class="intro-grid">
+        <h1 id="page-title">Seminars &<br><span>presentations.</span></h1>
+        <div class="intro-copy">
+          <p>New ideas. Different perspectives.<br>A conversation worth being part of.</p>
+          <a class="text-link" href="#programme">Explore the programme <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container featured-section" aria-label="Next event">
+      <div id="featured"></div>
+    </section>
+
+    <section class="container programme" id="programme" aria-labelledby="programme-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE PROGRAMME</p>
+          <h2 id="programme-heading">Find your next conversation.</h2>
+        </div>
+        <span class="timezone">All times are in Oslo time</span>
+      </div>
+
+      <div class="programme-toolbar">
+        <div class="view-tabs" role="group" aria-label="Event period">
+          <button id="upcoming-tab" class="view-tab active" type="button" data-view="upcoming" aria-pressed="true" aria-controls="event-list">Upcoming <span id="upcoming-count" class="count">0</span></button>
+          <button id="archive-tab" class="view-tab" type="button" data-view="archive" aria-pressed="false" aria-controls="event-list">Past events <span id="archive-count" class="count">0</span></button>
+        </div>
+        <label class="search-field">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <span class="sr-only">Search events</span>
+          <input type="search" id="search" placeholder="Search topics or speakers…" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="filter-row">
+        <div class="select-wrap">
+          <label class="sr-only" for="format">Event format</label>
+          <select id="format">
+            <option value="all">All formats</option>
+            <option value="Seminar">Seminars</option>
+            <option value="Presentation">Presentations</option>
+            <option value="Guest lecture">Guest lectures</option>
+          </select>
+        </div>
+        <p class="results-label" id="results-label" role="status" aria-live="polite"></p>
+        <span class="sample-label"><span aria-hidden="true"></span> Example programme</span>
+      </div>
+
+      <div id="event-list"></div>
+      <noscript><p class="empty-state">Please enable JavaScript to view the event programme.</p></noscript>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-inner">
+        <div>
+          <p class="eyebrow">IDEAS GROW WHEN WE SHARE THEM</p>
+          <h2 id="about-heading">A meeting place<br>for curious minds.</h2>
+        </div>
+        <div class="about-copy">
+          <p>A space for research, fresh perspectives, and thoughtful discussion. Discover seminars and presentations from across disciplines, and explore the ideas shared in previous talks.</p>
+          <p>Find the time, place, and abstract for each event in the programme. Previous events stay in the archive, with slides and recordings when available.</p>
+          <a class="text-link" href="https://www.uis.no/en/research/research-at-uis" target="_blank" rel="noopener">Explore research at UiS <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-top">
+      <img class="footer-logo" src="assets/uis-logo.svg" alt="University of Stavanger" width="176" height="66" loading="lazy">
+      <p>Seminars & presentations<br><span>Knowledge shared. Perspectives expanded.</span></p>
+      <a class="text-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+    <div class="footer-bottom">
+      <p>Local design preview · All listed events and speakers are fictional examples.</p>
+      <span>Stavanger, Norway</span>
+    </div>
+  </footer>
+
+  <dialog id="event-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-top"><span class="eyebrow">EVENT DETAILS</span><button type="button" class="close-button" aria-label="Close event details" autofocus>×</button></div>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
