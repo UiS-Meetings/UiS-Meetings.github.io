@@ -84,8 +84,7 @@ function renderFeatured() {
         <button class="primary-button" type="button" data-event="${escapeHtml(event.id)}">View seminar <span aria-hidden="true">→</span></button>
       </div>
       <figure class="featured-image">
-        <img src="assets/uis-campus.jpg" alt="University building and trees at the Ullandhaug campus in Stavanger" width="650" height="488" fetchpriority="high">
-        <figcaption>${icon("pin")}Ullandhaug campus, Stavanger</figcaption>
+        <img src="assets/research-placeholder.png" alt="Abstract network of connected particles on a dark background" width="1200" height="800" fetchpriority="high">
       </figure>
     </article>`;
   // The next event can be a presentation or guest lecture, too.
